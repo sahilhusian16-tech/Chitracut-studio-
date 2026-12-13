@@ -1,0 +1,6 @@
+{
+  "name": "ChitraCut Studio",
+  "description": "AI Reels & Shorts Video Editor with Hindi Voiceover, Auto Subtitles, Photo-to-Video, Background Removal, and DJ Music Effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
